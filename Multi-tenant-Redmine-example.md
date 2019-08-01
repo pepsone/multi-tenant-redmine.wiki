@@ -1,4 +1,4 @@
-# POC: Redmine with multi-tenancy database example
+## POC: Redmine with multi-tenancy database example
 
 Redmine extended by Apartment gem: https://github.com/influitive/apartment for database multi-tenancy use.
 
